@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kilnheart, a roguelike deckbuilder</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="topbar">
+    <div id="brand">KILNHEART</div>
+    <div id="run-stats"></div>
+    <div id="run-progress" title="Rooms cleared"></div>
+    <button id="help-btn" type="button">How to play</button>
+    <button id="sound-btn" type="button">Sound on</button>
+  </header>
+  <main id="screen"></main>
+  <div id="toast" aria-live="polite"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
